@@ -1,0 +1,6 @@
+{
+  "name": "SkillSwap – Peer Skill Exchange & Time-Credit Platform",
+  "description": "A peer-to-peer skill exchange and time-credit platform with a skill marketplace, credit wallet, 7-day session booking, session management, and mentor desk.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
